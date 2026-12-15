@@ -1,6 +1,8 @@
 # Auto-print
 Find PDFs and automatically printing automation
-Sbse phle ek folder milega jiske andar PDFs, Reports, Codes aur Print by python naam ki folders aur files milegi.
+aapko ek folder banana pdega aur uska naam rkhna hai "Auto_Print"
+Es folder me aapko do aur folder banane hai ek to "PDFs" ka jisme ham pdf rkhenge aur dusra Reports ka, aur do file upload krke dunga wo bhi esi folder me rkhni hai.
+ab aapko kuch aisa interface dikhega PDFs, Reports, Codes aur Print by python naam ki folders aur files milegi.
 "PDFs" folder: Eske ander ham wo sabhi pdf rkhenge jisko hame print krna hai.
 "Reports": Esme automatic do .xlxs file banegi jinka naam; Missing_codes & Print_Report hoga, 
 Missing code me jo bhi pdf file nhi mili hogi uska data banega.
